@@ -1,0 +1,3 @@
+# Standalone project only. Trust/activation is still required in the host.
+[plugins."growtogether@growtogether-local"]
+enabled = true

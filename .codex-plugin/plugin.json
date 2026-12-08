@@ -1,0 +1,7 @@
+{
+  "name": "growtogether",
+  "version": "0.2.0",
+  "description": "与君共进：为既有 AI 伙伴添加目标、打卡、奖励与复盘能力。",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

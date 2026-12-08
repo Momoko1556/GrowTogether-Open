@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>窗口监督 · 与君共进</title>
+<link rel="stylesheet" href="/styles.css"><script type="module" src="/supervision.js"></script>
+<style>.super{max-width:860px;padding:22px;margin:auto}.super form{display:grid;gap:12px}.super label{display:grid;gap:5px}.super fieldset{display:flex;gap:12px;flex-wrap:wrap}.super fieldset label,.super .inline{display:flex;align-items:center;gap:6px}.super input:not([type=checkbox]),.super textarea{width:100%;max-width:100%;font:inherit;padding:6px}.super article{margin:14px 0;padding:18px;border:1px solid #9aab9c;border-radius:1rem}.super textarea{min-height:8em}.super button{margin:4px}.super .hide{display:none}</style>
+</head>
+<body><main class="super">
+<p><a href="/">← 成长面板</a> / 与君共进</p>
+<h1>窗口监督</h1>
+<p>每个监督任务各有自己的聊天窗口、开工提醒、验收时间和奖励。保存这里只生成工作流，不会替宿主安装插件或开启定时任务。</p>
+<p id="status" role="status"></p>
+<form id="login" class="hide"><label>个人访问令牌<input name="token" type="password" required></label><button>进入</button></form>
+<section id="page" class="hide">
+<h2>新建监督任务</h2>
+<form id="create">
+<label>任务名<input name="title" required maxlength="100" placeholder="英语阅读"></label>
+<label>目标与交作业方式<input name="goal" required maxlength="320" placeholder="每天读 20 分钟，并发一张笔记照片"></label>
+<label>验收合格标准<input name="criteria" required maxlength="320" placeholder="笔记里有三条自己的理解"></label>
+<label>合格即发的奖励<input name="reward_rule" required maxlength="320" placeholder="由原有 AI 创作一句双语鼓励"></label>
+<label>AI 宿主<input name="host" required maxlength="80" placeholder="ChatGPT"></label>
+<label>目标窗口标识<input name="window" required maxlength="320" placeholder="宿主提供的会话 ID；手动流程可用自选代号"></label>
+<label>时区<input name="tz" value="Asia/Shanghai" required></label>
+<label>开工提醒<input name="remind" type="time" value="10:00" required></label>
+<label>作业验收<input name="review" type="time" value="16:00" required></label>
+<fieldset id="days"><legend>运行日（未选为休息）</legend></fieldset>
+<label class="inline"><input name="consent" type="checkbox" required>已核对窗口、时间、合格标准和奖励</label>
+<button class="button" type="submit">保存监督任务</button>
+</form>
+<h2>我的监督任务</h2>
+<div id="tasks"></div>
+</section></main></body></html>

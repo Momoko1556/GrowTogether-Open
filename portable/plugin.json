@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "grow-supervisor",
+  "version": "0.3.1",
+  "description": "与君共进：每日课件 PDF、多窗口提醒、作业验收和即时奖励。",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "与君共进",
+        "shortDescription": "监督任务、验收作业和发放奖励",
+        "longDescription": "在你指定的聊天中约定任务和合格标准，验收提交的作业，并在达标后创作奖励。定时提醒和验收取决于当前聊天环境的调度能力。支持的宿主可在开工时把每日任务或课件作为 PDF 附件送到原窗口。",
+        "developerName": "Momoko1556",
+        "category": "Productivity",
+        "capabilities": [
+          "任务提醒",
+          "作业验收",
+          "奖励创作",
+          "每日课件 PDF"
+        ]
+      }
+    }
+  }
+}
